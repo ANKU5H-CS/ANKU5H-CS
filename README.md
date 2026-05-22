@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi 👋, I'm Ankush Dhanorkar
 
-<!--
-**ANKU5H-CS/ANKU5H-CS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring SOC Analyst | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+🔹 Passionate about Cybersecurity, Threat Intelligence, and Blue Teaming  
+🔹 Currently learning SOC Operations, SIEM, and Threat Hunting  
+🔹 Working on cybersecurity projects using Python, MongoDB, Linux, and Networking tools  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Skills & Tools
+
+- Python
+- Linux
+- MongoDB
+- Networking
+- Nmap
+- Wireshark
+- Git & GitHub
+- OSINT
+- Threat Intelligence
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 Threat Intelligence Platform
+Python and MongoDB based platform for collecting and managing OSINT threat feeds.
+
+### 🔹 Advanced Network Scanner
+Python-based network scanner for device discovery and TCP port scanning.
+
+### 🔹 SOC Monitoring & Log Analysis Lab
+Hands-on SOC monitoring and network analysis lab using Kali Linux and Wireshark.
+
+---
+
+## 📚 Currently Learning
+
+- SOC Operations
+- SIEM Tools
+- Threat Hunting
+- Blue Teaming
+- Incident Response
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/ANKUSH-CS
+- LinkedIn: www.linkedin.com/in/ankush-dhanorkar-37743025a
