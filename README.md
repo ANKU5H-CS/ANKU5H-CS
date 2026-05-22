@@ -1,5 +1,15 @@
 # Hi 👋, I'm Ankush Dhanorkar
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Professional-red?style=for-the-badge)
+
+![SOC Analyst](https://img.shields.io/badge/SOC-Analyst-blue?style=for-the-badge)
 ## 🚀 Aspiring SOC Analyst | Cybersecurity Enthusiast
 
 🔹 Passionate about Cybersecurity, Threat Intelligence, and Blue Teaming  
