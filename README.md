@@ -57,5 +57,5 @@ Hands-on SOC monitoring and network analysis lab using Kali Linux and Wireshark.
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/ANKUSH-CS
+- GitHub: https://github.com/ANKU5H-CS
 - LinkedIn: www.linkedin.com/in/ankush-dhanorkar-37743025a
